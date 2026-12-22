@@ -2,6 +2,11 @@
 
 *****3D-S3***: A Comprehensive semi-supervised Segmentation Framework for Crop Point Cloud under Limited Labeling Conditions**
 
+-  The dataset is publicly available and can be accessed via the website :
+```
+https://www.plantplus.cn/cn/dataset/CE08BF1AE05448D531CCBB495627EACB
+```
+
 -  Innovation: We introduced a two-stage semi-supervised segmentation framework (***3D-S3***) to alleviate the challenge of leaf ear segmentation in wheat and rice point clouds. The framework is mainly composed of four modules: adaptive point cloud transformation, global similarity, intra-class similarity, and inter-class separation.
 
 <p align="center">
@@ -97,11 +102,6 @@ If you want to run other models, please modify the run command in the nohup.sh f
 nohup python pct_main.py > /your root/Pointnext/output/pct.log 2>&1 &
 ```
 Other models are similar; you only need to change the python file name of "examples/shapenetpart/model_name.py"，that you want to run in the run command of the file.
-
-The dataset is publicly available and can be accessed via the website :
-```
-https://www.plantplus.cn/cn/dataset/CE08BF1AE05448D531CCBB495627EACB
-```
 
 
 ### Acknowledgment
