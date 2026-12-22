@@ -1,13 +1,13 @@
 # 3D-S3
 
-*****3D-S3***: A Comprehensive semi-supervised Segmentation Framework for Crop Point Cloud under Limited Labeling Conditions**
+**Reducing data dependence in 3D leaf–panicle segmentation: A semi-supervised strategy **
 
 -  The dataset is publicly available and can be accessed via the website :
 ```
 https://www.plantplus.cn/cn/dataset/CE08BF1AE05448D531CCBB495627EACB
 ```
 
--  Innovation: We introduced a two-stage semi-supervised segmentation framework (***3D-S3***) to alleviate the challenge of leaf ear segmentation in wheat and rice point clouds. The framework is mainly composed of four modules: adaptive point cloud transformation, global similarity, intra-class similarity, and inter-class separation.
+-  Innovation: We introduced a two-stage semi-supervised segmentation strategy (***3D-S3***) to alleviate the challenge of leaf ear segmentation in wheat and rice point clouds. The framework is mainly composed of four modules: adaptive point cloud transformation, global similarity, intra-class similarity, and inter-class separation.
 
 <p align="center">
 <img src="docs/projects/misc/3D-S3.png" width=85% height=85% class="center">
