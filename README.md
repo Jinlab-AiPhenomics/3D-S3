@@ -96,8 +96,13 @@ If you want to run other models, please modify the run command in the nohup.sh f
 ```
 nohup python pct_main.py > /your root/Pointnext/output/pct.log 2>&1 &
 ```
+Other models are similar; you only need to change the python file name of "examples/shapenetpart/model_name.py"，that you want to run in the run command of the file.
 
-Other models are similar; you only need to change the python file name of "examples/shapenetpart/model_name.py"，that you want to run in the run command of the n file.
+The dataset is publicly available and can be accessed via the website :
+```
+https://www.plantplus.cn/cn/dataset/CE08BF1AE05448D531CCBB495627EACB
+```
+
 
 ### Acknowledgment
 This library is inspired by [PointNeXt](https://guochengqian.github.io/PointNeXt/modelzoo/). 
